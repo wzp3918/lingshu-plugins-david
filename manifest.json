@@ -1,0 +1,116 @@
+{
+  "plugins": [
+    {
+      "id": "douban-movie",
+      "name": "豆瓣电影榜",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-20",
+      "author": "G36002",
+      "description": "豆瓣热门电影榜单与评分",
+      "sourceUrl": "https://movie.douban.com",
+      "categories": [
+        "video"
+      ],
+      "tags": [
+        "电影",
+        "榜单",
+        "评分"
+      ],
+      "languages": [
+        "zh-Hans"
+      ],
+      "contentRating": "safe",
+      "minRuntimeVersion": "1.7.0",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=movie.douban.com&sz=256"
+    },
+    {
+      "id": "douyin-hot",
+      "name": "抖音热榜",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-20",
+      "author": "G36002",
+      "description": "抖音热榜话题与热度",
+      "sourceUrl": "https://www.douyin.com/hot",
+      "categories": [
+        "news"
+      ],
+      "tags": [
+        "热榜",
+        "短视频"
+      ],
+      "languages": [
+        "zh-Hans"
+      ],
+      "contentRating": "safe",
+      "minRuntimeVersion": "1.7.0",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=douyin.com&sz=256"
+    },
+    {
+      "id": "ithome",
+      "name": "IT之家",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-20",
+      "author": "G36002",
+      "description": "IT之家最新科技资讯",
+      "sourceUrl": "https://www.ithome.com",
+      "categories": [
+        "news"
+      ],
+      "tags": [
+        "科技",
+        "资讯"
+      ],
+      "languages": [
+        "zh-Hans"
+      ],
+      "contentRating": "safe",
+      "minRuntimeVersion": "1.7.0",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=ithome.com&sz=256"
+    },
+    {
+      "id": "kr36-flash",
+      "name": "36氪快讯",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-20",
+      "author": "G36002",
+      "description": "36氪实时商业科技快讯",
+      "sourceUrl": "https://36kr.com/newsflashes",
+      "categories": [
+        "news"
+      ],
+      "tags": [
+        "快讯",
+        "商业",
+        "科技"
+      ],
+      "languages": [
+        "zh-Hans"
+      ],
+      "contentRating": "safe",
+      "minRuntimeVersion": "1.7.0",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=36kr.com&sz=256"
+    },
+    {
+      "id": "weibo-hot",
+      "name": "微博热搜",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-20",
+      "author": "G36002",
+      "description": "微博实时热搜榜单与热度",
+      "sourceUrl": "https://s.weibo.com/top/summary?cate=realtimehot",
+      "categories": [
+        "news"
+      ],
+      "tags": [
+        "热搜",
+        "社交"
+      ],
+      "languages": [
+        "zh-Hans"
+      ],
+      "contentRating": "safe",
+      "minRuntimeVersion": "1.7.0",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=weibo.com&sz=256"
+    }
+  ]
+}
