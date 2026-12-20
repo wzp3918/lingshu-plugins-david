@@ -111,6 +111,29 @@
       "contentRating": "safe",
       "minRuntimeVersion": "1.7.0",
       "iconUrl": "https://www.google.com/s2/favicons?domain=weibo.com&sz=256"
+    },
+    {
+      "id": "hongguo-drama",
+      "name": "红果短剧热播榜",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-20",
+      "author": "G36002",
+      "description": "红果短剧官方公开热播榜：剧名、封面、热度、评分与集数，详情简介并跳回红果原页观看",
+      "sourceUrl": "https://hongguoduanju.com/rank/hot-drama",
+      "categories": [
+        "video"
+      ],
+      "tags": [
+        "短剧",
+        "榜单",
+        "红果"
+      ],
+      "languages": [
+        "zh-Hans"
+      ],
+      "contentRating": "safe",
+      "minRuntimeVersion": "1.7.0",
+      "iconUrl": "https://www.google.com/s2/favicons?domain=hongguoduanju.com&sz=256"
     }
   ]
 }
